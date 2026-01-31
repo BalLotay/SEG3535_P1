@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Balpreet's Portfolio</title>
+  <script type="module" src="./js/main.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body class="100vh w-75 mx-auto">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary rounded-pill">
+    <div class="container-fluid px-0">
+      <a class="nav-link logo navbar-brand" href="#top"><img src="./assets/favicon/logo.png"
+          alt="logo"></a>
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="#projects">Projects</a>
+        </li>
+        <li>
+          <a class="navbar-item nav-link" href="https://github.com/BalLotay">GitHub</a>
+        </li>
+        <li>
+          <button class="navbar-item btn btn-sm border-0 fs-5 px-2 py-1 btn-theme-toggle" id="themeToggle"
+            title="Toggle theme">
+            <i class="toggle-icon">🌙</i>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container py-4">
+    <h1 id="top" class="display-4 fw-bold mb-3">Balpreet Singh</h1>
+    <p class="lead text-muted">Computer Science student at the University of Ottawa interested in Software Engineering,
+      Web Development, and Machine Learning.</p>
+  </div>
+  <div class="container py-3">
+    <h2 class="mb-3">My Working Style</h2>
+    <p class="text-muted">I love working with other developers and collaborating on projects. I believe in open
+      communication, constructive feedback, and continuous learning.</p>
+  </div>
+
+  <div class="container py-3">
+    <h2 id="projects" class="mb-4">Projects</h2>
+    <div class="row row-cols-1 row-cols-md-3 row-cols-lg-4 g-4">
+      <div class="col">
+        <div class="card">
+          <img src="./assets/project_screenshots/SGDetector.png" alt="Specific Gravity Detector"
+            class="card-img-bottom image-fluid">
+          <div class="card-body">
+            <h3 class="card-title">Specific Gravity Detector</h3>
+            <div class="card-text">A device that accurately measures brewing metrics and logs specific gravity. Built
+              for Beyond The Pale, Ottawa.</div>
+            <a href="https://makerepo.com/nobri040/1292.gng1103b2specific-gravity"
+              class="btn btn-primary border-3 rounded-pill">View Project</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="./assets/project_screenshots/asciiME.png" alt="asciiME" class="card-img-bottom image-fluid">
+          <div class="card-body">
+            <h3 class="card-title">asciiME</h3>
+            <div class="card-text">A command-line Python program that renders a person's face in ASCII characters in the
+              terminal. Built with numpy, pytest, Pillow, and face_recognition.</div>
+            <a href="https://github.com/BalLotay/asciiME" class="btn btn-primary border-3 rounded-pill">View Project</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="./assets/project_screenshots/eHotels.png" alt="eHotels" class="card-img-bottom image-fluid">
+          <div class="card-body">
+            <h3 class="card-title">eHotels</h3>
+            <div class="card-text">A hotel management system allowing room booking, renting and creating. Built with
+              Java, HTML, Bootstrap, PostgreSQL, and Apache.</div>
+            <a href="https://github.com/BalLotay/eHotels" class="btn btn-primary border-3 rounded-pill">View Project</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="./assets/project_screenshots/rock-paper-scissors.png" alt="Rock, Paper, Scissors"
+            class="card-img-bottom image-fluid">
+          <div class="card-body">
+            <h3 class="card-title">Rock, Paper, Scissors</h3>
+            <div class="card-text">The Rock, Paper, Scissors game</div>
+            <a href="https://ballotay.github.io/rock-paper-scissors/" class="btn btn-primary border-3 rounded-pill">View
+              Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
